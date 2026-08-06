@@ -1,6 +1,8 @@
 site_name: 我的个人文档
 site_description: 个人知识库与笔记
-site_url: ""
+site_url: "https://niuwacc.github.io/my-docs/"
+repo_url: https://github.com/niuwacc/my-docs
+edit_uri: edit/main/docs/
 
 theme:
   name: material
@@ -58,4 +60,5 @@ nav:
   - 首页: index.md
   - 笔记:
     - 快速开始: notes/getting-started.md
+    - pokemon: motes/pokemon_list.md
   - 关于: about.md
