@@ -1,0 +1,61 @@
+site_name: 我的个人文档
+site_description: 个人知识库与笔记
+site_url: ""
+
+theme:
+  name: material
+  language: zh
+  palette:
+    # 亮色模式
+    - scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: 切换到暗色模式
+    # 暗色模式
+    - scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: 切换到亮色模式
+  features:
+    - navigation.instant        # 即时加载（SPA 体验）
+    - navigation.tracking       # URL 跟踪导航
+    - navigation.tabs           # 顶部标签页导航
+    - navigation.sections       # 侧边栏分组
+    - navigation.expand         # 自动展开导航
+    - navigation.top            # 回到顶部按钮
+    - search.suggest            # 搜索建议
+    - search.highlight          # 搜索高亮
+    - content.code.copy         # 代码块复制按钮
+    - content.tabs.link         # 标签联动
+
+plugins:
+  - search:
+      lang:
+        - zh
+        - en
+
+markdown_extensions:
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.superfences       # 代码块增强
+  - pymdownx.inlinehilite      # 行内代码高亮
+  - pymdownx.snippets          # 代码片段引入
+  - pymdownx.extra             # 额外 Markdown 扩展
+  - pymdownx.tabbed:
+      alternate_style: true    # 标签页
+  - pymdownx.details           # 折叠块
+  - admonition                 # 提示框
+  - attr_list                  # 属性列表
+  - md_in_html                 # HTML 中使用 Markdown
+  - toc:
+      permalink: true          # 目录锚点链接
+
+nav:
+  - 首页: index.md
+  - 笔记:
+    - 快速开始: notes/getting-started.md
+  - 关于: about.md
